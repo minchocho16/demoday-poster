@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>데모데이 이미지 맵</title>
+</head>
+<body>
+
+<img src="제목을 입력해주세요..jpg" usemap="#image-map" alt="2025 더 우아한 데모데이 포스터">
+
+<map name="image-map">
+    <area target="_blank" 
+          alt="기업 정보" 
+          title="기업 정보" 
+          href="https://game-hub.notion.site/2025-296e8f36da1880ca9d1bc2ff595256d7" 
+          coords="636,2193,1061,2333" 
+          shape="rect">
+
+    <area target="_blank" 
+          alt="참관 신청" 
+          title="참관 신청" 
+          href="https://docs.google.com/forms/d/e/1FAIpQLSf4gvrPDMErcw1v3pJzozLDhl2MDCInqLXpoGOsOqLXaAnRCg/viewform?usp=dialog" 
+          coords="1609,2200,2018,2328" 
+          shape="rect">
+</map>
+
+</body>
+</html>
